@@ -83,12 +83,13 @@
   <body>
     <main>
       <h1>노래방 리모컨 개인정보처리방침</h1>
-      <p class="meta">시행일: 2026년 10월 12일 · <a href="#english">English</a></p>
+      <p class="meta">시행일: 2026년 12월 29일 · <a href="#english">English</a></p>
 
       <div class="summary">
         <p>
           노래방 리모컨(Karaoke Remote)은 재생 중인 음악의 키·피치·속도를 바꾸고 곡을 예약하는 Chrome 확장
           프로그램입니다. 소리는 모두 사용자의 기기 안에서 처리되며, 어떤 소리도, 방문 기록도, 페이지 내용도 수집하지
+          않습니다. 재생 중인 소리, 곡 제목, 예약한 링크는 기능을 제공하기 위해 기기 안에서만 처리하며 개발자에게 전송하지
           않습니다. 외부와 통신하는 경우는 유료 기능(Pro)의 라이선스를 확인할 때와, 예약한 링크의 제목을 가져올
           때뿐입니다.
         </p>
@@ -126,6 +127,11 @@
           <td>라이선스를 해제하거나 확장 프로그램을 삭제하면 삭제</td>
         </tr>
         <tr>
+          <td>Pro 체험으로 부른 곡 수와 마지막 곡의 구분값(주소를 알아낼 수 없게 바꾼 값)</td>
+          <td>체험 10곡 세기</td>
+          <td>확장 프로그램을 삭제하면 삭제</td>
+        </tr>
+        <tr>
           <td>팝업에서 고른 표시 언어</td>
           <td>고른 언어로 표시</td>
           <td>확장 프로그램을 삭제하면 삭제</td>
@@ -134,12 +140,12 @@
 
       <h2>3. 외부로 전송되는 정보</h2>
       <p>
-        Pro 라이선스를 등록, 확인(하루에 한 번 정도), 해제할 때 확장 프로그램이 결제 대행사 Lemon Squeezy의 라이선스
-        서버(api.lemonsqueezy.com)에 다음 정보를 보냅니다.
+        Pro 라이선스를 등록, 확인(하루에 한 번 정도), 해제할 때 확장 프로그램이 결제 대행사 Creem의 라이선스
+        서버(api.creem.io)에 다음 정보를 보냅니다.
       </p>
       <ul>
         <li>라이선스 키</li>
-        <li>활성화 ID(등록할 때 Lemon Squeezy가 발급하는 임의의 값)</li>
+        <li>활성화 ID(등록할 때 Creem이 발급하는 임의의 값)</li>
         <li>브라우저 종류를 나타내는 이름(예: “Chrome (MacIntel)”)</li>
       </ul>
       <p>
@@ -148,21 +154,21 @@
         이 요청에는 로그인 정보(쿠키)를 싣지 않습니다.
       </p>
       <p>
-        인터넷 통신의 특성상 이때 IP 주소가 상대 서버에 전달됩니다. 예약과 라이선스는 모두 Pro 기능이므로, Pro를 쓰지
-        않으면 확장 프로그램은 외부와 통신하지 않습니다.
+        인터넷 통신의 특성상 이때 IP 주소가 상대 서버에 전달됩니다. 라이선스를 등록하지 않고 제목을 모르는 링크도
+        예약하지 않으면 확장 프로그램은 외부와 통신하지 않습니다. AI 보컬 제거도 기기 안에서만 실행됩니다.
       </p>
 
       <h2>4. 결제</h2>
       <p>
-        Pro 구매는 판매 대행사(Merchant of Record)인 Lemon Squeezy(Link, LLC, 옛 Lemon Squeezy LLC, 미국)의 결제 페이지에서
-        이루어집니다. 이름, 이메일, 결제 수단, 청구지 등 결제에 필요한 정보는 Lemon Squeezy가 직접 수집하고 처리하며,
+        Pro 구매는 판매 대행사(Merchant of Record)인 Creem(Armitage Labs OÜ, 에스토니아)의 결제 페이지에서
+        이루어집니다. 이름, 이메일, 결제 수단, 청구지 등 결제에 필요한 정보는 Creem이 직접 수집하고 처리하며,
         개발자는 카드 번호 등 결제 수단 정보를 받지 않습니다. 자세한 내용은
-        <a href="https://www.lemonsqueezy.com/privacy">Lemon Squeezy 개인정보처리방침</a>을 참고해 주세요.
+        <a href="https://www.creem.io/privacy">Creem 개인정보처리방침</a>을 참고해 주세요.
       </p>
       <p>
-        개발자는 판매자로서 Lemon Squeezy가 제공하는 주문 내역(구매자 이름, 이메일, 구매 상품, 결제 국가, 주문 일시)을
+        개발자는 판매자로서 Creem이 제공하는 주문 내역(구매자 이름, 이메일, 구매 상품, 결제 국가, 주문 일시)을
         열람할 수 있으며, 이를 라이선스 발급, 환불, 문의 응대에만 사용합니다. 이 정보는 관련 법령이 정한 기간 동안
-        Lemon Squeezy에 보관됩니다.
+        Creem에 보관됩니다.
       </p>
 
       <h2>5. 제3자 제공</h2>
@@ -175,7 +181,9 @@
       <ul>
         <li>
           <strong>모든 사이트의 데이터 읽기 및 변경</strong>: 어느 사이트에서든 재생 중인 영상·오디오를 찾아 소리를
-          처리하기 위해 필요합니다. 페이지의 다른 내용을 읽어 수집하지 않습니다.
+          처리하기 위해 필요합니다. 곡 이름을 표시하기 위해 탭 제목과 예약하려고 우클릭한
+          링크의 글자를 읽고, 3번에 적은 제목 요청과 라이선스 확인에도 이 권한을 씁니다. 페이지의 다른 내용을 읽어 수집하지
+          않습니다.
         </li>
         <li><strong>저장소</strong>: 2번의 설정, 예약 목록, 라이선스 정보를 브라우저에 저장합니다.</li>
         <li><strong>스크립트 실행</strong>: 설치 전에 이미 열려 있던 탭에서도 기능이 동작하도록 합니다.</li>
@@ -190,7 +198,7 @@
       <h2>7. 이용자의 권리</h2>
       <p>
         기기에 저장된 정보는 팝업의 Pro 창에서 라이선스를 해제하거나 확장 프로그램을 삭제하면 지워집니다. 구매 정보의
-        열람, 정정, 삭제를 원하시면 아래 이메일로 요청해 주세요. Lemon Squeezy에 직접 요청하실 수도 있습니다.
+        열람, 정정, 삭제를 원하시면 아래 이메일로 요청해 주세요. Creem에 직접 요청하실 수도 있습니다.
       </p>
 
       <h2>8. 아동</h2>
@@ -207,13 +215,14 @@
 
     <main id="english" lang="en">
       <h1>Karaoke Remote Privacy Policy</h1>
-      <p class="meta">Effective 12 October 2026</p>
+      <p class="meta">Effective 29 December 2026</p>
 
       <div class="summary">
         <p>
           Karaoke Remote (노래방 리모컨) is a Chrome extension that changes the key, pitch and speed of music as it
           plays and lets you queue songs. All audio is processed on your device. The extension does not collect any
-          audio, browsing history or page content. The only times it talks to a server are to check a licence for
+          audio, browsing history or page content. The sound that is playing, song titles and the links you queue are
+          processed on your device to provide these features and are never sent to the developer. The only times it talks to a server are to check a licence for
           the paid features (Pro) and to fetch the title of a link you queue.
         </p>
       </div>
@@ -250,6 +259,11 @@
           <td>You remove the licence or uninstall the extension</td>
         </tr>
         <tr>
+          <td>The number of songs sung on the Pro trial, and a fingerprint of the last one (not its address)</td>
+          <td>Counting the 10 trial songs</td>
+          <td>You uninstall the extension</td>
+        </tr>
+        <tr>
           <td>The display language picked in the popup</td>
           <td>Showing the popup in that language</td>
           <td>You uninstall the extension</td>
@@ -259,11 +273,11 @@
       <h2>3. What is sent off your device</h2>
       <p>
         When you register, re-check (about once a day) or remove a Pro licence, the extension sends the following to
-        the licence server of the payment provider Lemon Squeezy (api.lemonsqueezy.com):
+        the licence server of the payment provider Creem (api.creem.io):
       </p>
       <ul>
         <li>the licence key,</li>
-        <li>the activation ID (a random value issued by Lemon Squeezy when the key is registered),</li>
+        <li>the activation ID (a random value issued by Creem when the key is registered),</li>
         <li>a label for the kind of browser (for example “Chrome (MacIntel)”).</li>
       </ul>
       <p>
@@ -272,21 +286,22 @@
         YouTube's title service first). The request carries no login information (cookies).
       </p>
       <p>
-        As with any internet request, your IP address reaches the server in the process. The queue and the licence
-        are both Pro features, so without Pro the extension makes no network requests at all.
+        As with any internet request, your IP address reaches the server in the process. If you neither register a
+        licence nor queue a link whose title is unknown, the extension contacts no server. AI vocal removal also
+        runs entirely on your device.
       </p>
 
       <h2>4. Payments</h2>
       <p>
-        Pro is sold through Lemon Squeezy (Link, LLC, formerly Lemon Squeezy LLC, United States), which acts as merchant of record. Your
-        name, email address, payment method and billing details are collected and processed by Lemon Squeezy on its
+        Pro is sold through Creem (Armitage Labs OÜ, Estonia), which acts as merchant of record. Your
+        name, email address, payment method and billing details are collected and processed by Creem on its
         checkout page; the developer never receives card numbers or other payment credentials. See the
-        <a href="https://www.lemonsqueezy.com/privacy">Lemon Squeezy privacy policy</a>.
+        <a href="https://www.creem.io/privacy">Creem privacy policy</a>.
       </p>
       <p>
-        As the seller, the developer can see the order records Lemon Squeezy provides (buyer name, email address,
+        As the seller, the developer can see the order records Creem provides (buyer name, email address,
         product, country and time of purchase) and uses them only to issue licences, handle refunds and answer
-        support requests. These records are kept by Lemon Squeezy for as long as the law requires.
+        support requests. These records are kept by Creem for as long as the law requires.
       </p>
 
       <h2>5. Sharing</h2>
@@ -299,7 +314,9 @@
       <ul>
         <li>
           <strong>Read and change data on all websites</strong>: needed to find the video or audio playing on whatever
-          site you are on and process its sound. No other page content is read or collected.
+          site you are on and process its sound. To name a song it reads the tab's title, or the text
+          of a link you right-click to queue, and the title and licence requests in section 3 also use it. No other page
+          content is read or collected.
         </li>
         <li><strong>Storage</strong>: keeps the settings, queue and licence details listed in section 2 in your browser.</li>
         <li><strong>Scripting</strong>: makes the extension work in tabs that were already open when it was installed.</li>
@@ -314,8 +331,8 @@
       <h2>7. Your rights</h2>
       <p>
         Data stored on your device is erased when you remove the licence in the Pro panel or uninstall the extension.
-        To access, correct or delete your purchase records, write to the address below; you can also contact Lemon
-        Squeezy directly.
+        To access, correct or delete your purchase records, write to the address below; you can also contact Creem
+        directly.
       </p>
 
       <h2>8. Children</h2>
